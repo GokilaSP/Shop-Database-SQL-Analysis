@@ -1,0 +1,7 @@
+1. Open DB Browser for SQLite.
+2. Create a new database named shop_analysis.db.
+3. Open setup.sql and execute it.
+4. Open analysis_queries.sql and run the queries.
+5. Review the sample CSV files in outputs/.
+6. Add your name to README.md and the PDF before publishing.
+7. Upload the complete folder to a public GitHub repository or Google Drive link.
